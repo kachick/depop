@@ -25,8 +25,8 @@ importers:
         specifier: 0.28.2
         version: 0.28.2
       fflate:
-        specifier: 0.8.3
-        version: 0.8.3
+        specifier: 0.8.4
+        version: 0.8.4
       ghadiag:
         specifier: github:kachick/ghadiag
         version: https://codeload.github.com/kachick/ghadiag/tar.gz/e8e80c2255f0072014b82e556ff73dc7711676ea
@@ -225,8 +225,8 @@ packages:
   fast-uri@3.1.9:
     resolution: {integrity: sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ==}
 
-  fflate@0.8.3:
-    resolution: {integrity: sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==}
+  fflate@0.8.4:
+    resolution: {integrity: sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==}
 
   ghadiag@https://codeload.github.com/kachick/ghadiag/tar.gz/e8e80c2255f0072014b82e556ff73dc7711676ea:
     resolution: {gitHosted: true, integrity: sha512-pI4ibXuQqE0D1rYvyQ2JD8mkNZDz3wuD05BPPbpNE+jt55hUamyVyjGOVGPXrqplfrebXHKSIaQqdsWyyLhXVg==, tarball: https://codeload.github.com/kachick/ghadiag/tar.gz/e8e80c2255f0072014b82e556ff73dc7711676ea}
@@ -411,7 +411,7 @@ snapshots:
 
   fast-uri@3.1.9: {}
 
-  fflate@0.8.3: {}
+  fflate@0.8.4: {}
 
   ghadiag@https://codeload.github.com/kachick/ghadiag/tar.gz/e8e80c2255f0072014b82e556ff73dc7711676ea:
     dependencies:
