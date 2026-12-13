@@ -21,7 +21,7 @@
     "preact": "11.3.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "ajv": "8.20.0",
     "chrome-types": "0.1.469",
     "esbuild": "0.28.2",
