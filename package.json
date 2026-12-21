@@ -23,7 +23,7 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "ajv": "8.20.0",
-    "chrome-types": "0.1.469",
+    "chrome-types": "0.1.470",
     "esbuild": "0.28.2",
     "fflate": "0.8.4",
     "ghadiag": "github:kachick/ghadiag"
