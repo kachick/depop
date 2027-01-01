@@ -19,8 +19,8 @@ importers:
         specifier: 8.20.0
         version: 8.20.0
       chrome-types:
-        specifier: 0.1.470
-        version: 0.1.470
+        specifier: 0.1.471
+        version: 0.1.471
       esbuild:
         specifier: 0.28.2
         version: 0.28.2
@@ -207,8 +207,8 @@ packages:
   ajv@8.20.0:
     resolution: {integrity: sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==}
 
-  chrome-types@0.1.470:
-    resolution: {integrity: sha512-zfi3v1t+IYcpmspqnRfT1r34nrZ4ffpmmjq37x5MuT5y+l4ejGH8TmXRkgP6Ch4mIyYG9963cG0kMSdVi8bObA==}
+  chrome-types@0.1.471:
+    resolution: {integrity: sha512-AyQ9DCKk4rdNB3bcwfBlLxGK4FRUJlgTnMHtSKk/UR5z46urn4w9knCnZGD7snMeI9ZqwoYK+M02i/BOi16+ig==}
 
   cronstrue@2.59.0:
     resolution: {integrity: sha512-YKGmAy84hKH+hHIIER07VCAHf9u0Ldelx1uU6EBxsRPDXIA1m5fsKmJfyC3xBhw6cVC/1i83VdbL4PvepTrt8A==}
@@ -374,7 +374,7 @@ snapshots:
       json-schema-traverse: 1.0.0
       require-from-string: 2.0.2
 
-  chrome-types@0.1.470: {}
+  chrome-types@0.1.471: {}
 
   cronstrue@2.59.0: {}
 
