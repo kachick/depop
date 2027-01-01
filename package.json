@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "ajv": "8.20.0",
+    "ajv": "8.21.0",
     "chrome-types": "0.1.472",
     "esbuild": "0.28.2",
     "fflate": "0.8.4",
